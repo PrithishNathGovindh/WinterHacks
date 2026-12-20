@@ -1,0 +1,171 @@
+.donation-page {
+    min-height: 100vh;
+    padding-bottom: 40px;
+}
+
+.donation-hero {
+    text-align: center;
+    padding: 20px 20px 10px;
+}
+
+.donation-hero h1 {
+    font-family: 'Secular One', sans-serif;
+    font-size: 38px;
+    margin: 0 0 8px;
+    color: #111827;
+}
+
+.donation-hero p {
+    margin: 0 auto 10px;
+    max-width: 640px;
+    color: #374151;
+    font-size: 16px;
+}
+
+.demo-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid #cbd5e1;
+    color: #475569;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 999px;
+}
+
+.centers {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+    box-sizing: border-box;
+    align-items: stretch;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.centre {
+    display: flex;
+    flex-direction: column;
+    background: aliceblue;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    color: black;
+    width: 340px;
+    max-width: 92vw;
+    padding: 0;
+    overflow: hidden;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.centre:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
+    border-color: #2563eb;
+}
+
+.centre-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.centre-image-fallback {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #dbeafe, #e0e7ff);
+    color: #1e3a8a;
+    font-size: 36px;
+}
+
+.centre-image-fallback small {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.centre-body {
+    padding: 14px 16px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.centre-name {
+    font-family: 'Secular One', sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    color: #111827;
+}
+
+.centre-region {
+    font-size: 13px;
+    color: #4b5563;
+}
+
+.centre-cta {
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1d4ed8;
+}
+
+.centre-modal {
+    width: min(560px, 94vw);
+    max-height: 90vh;
+    overflow-y: auto;
+    background: aliceblue;
+    color: #111827;
+    border-radius: 14px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+}
+
+.centre-modal-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.centre-modal-content {
+    padding: 20px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.centre-modal-content h2 {
+    font-family: 'Secular One', sans-serif;
+    margin: 0;
+    font-size: 26px;
+}
+
+.centre-modal-row {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #1f2937;
+    word-break: break-word;
+}
+
+.centre-modal-row a {
+    color: #1d4ed8;
+    font-weight: 600;
+}
+
+.centre-modal-note {
+    margin: 4px 0 0;
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: #e0f2fe;
+    color: #0c4a6e;
+    font-size: 13px;
+    line-height: 1.45;
+}

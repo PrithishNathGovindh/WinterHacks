@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Secular+One&display=swap');
+
+body
+{
+    background-image: url("../../images/body.jpg");
+    background-color: #cccccc;
+    min-height: 100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.home-container{
+    display: flex;
+    width: 100%;
+    height: 90vh;
+    flex-direction: row;
+}
+
+.explore-container{
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+    width: 40%;
+    flex-direction: column;
+}
+
+.explore-title{
+    font-family: 'Secular One', sans-serif;
+    font-size: 72px;
+    transition: transform ease 1s;
+}
+
+
+.explore-description{
+    font-family: 'Secular One', sans-serif;
+    font-size: 20px;
+    font-weight: lighter;
+}
+
+.explore-button{
+    font-family: 'Secular One', sans-serif;
+    font-size: 18px;
+    padding: 8px 18px;
+    color: white;
+    background: #0000FF;
+    min-width: 110px;
+    width: auto;
+    margin-top: 10px;
+    text-align: center;
+    border-radius: 6px;
+    border: none;
+    transition: background 0.2s ease, transform 0.15s ease;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.explore-button:hover{
+    cursor: pointer;
+    background: royalblue;
+}
+
+.explore-button:disabled{
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.cta-wide {
+    padding: 10px 22px;
+}
+
+.cta-secondary {
+    background: #E40A2D;
+}
+
+.cta-secondary:hover {
+    background: #b90824;
+}
+
+.cta-ghost {
+    background: rgba(255, 255, 255, 0.85);
+    color: #1f2937;
+    border: 1.5px solid #1f2937;
+}
+
+.cta-ghost:hover {
+    background: #ffffff;
+}
+
+.explore-slider{
+    display: flex;
+    width: 60%;
+    flex-direction: column;
+    justify-content: center;
+    overflow: hidden;
+    transition: linear 1s;
+}
+
+.explore-slider .images{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    mask-image: linear-gradient(to right, black 80%, transparent 100%);
+}
+
+.images .active-image{
+    width: 350px;
+    height:550px;
+    margin: 20px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.images .nonActive-image{
+    height:450px;
+    width: 350px;
+    margin: 20px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.slider-marker{
+    display: flex;
+    flex-direction: row;
+}
+
+.arrow{
+    font-size: 30px;
+    margin: 20px;
+}
+
+.arrow:hover{
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.modal{
+    position: fixed;
+    z-index: 20;
+    left: 0;
+    top: 0;
+    width: 100vw;
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    background-color: rgba(0, 0, 0, 0.55);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    width: min(440px, 94vw);
+    max-height: 90vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+    background: aliceblue;
+    color: black;
+    border-radius: 12px;
+    padding: 28px 26px;
+    gap: 10px;
+    align-items: stretch;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.form-title{
+    font-family: 'Secular One', sans-serif;
+    font-size: 30px;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.form-subtitle {
+    text-align: center;
+    color: #4b5563;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.form-error {
+    background: #fee2e2;
+    border: 1px solid #f87171;
+    color: #991b1b;
+    padding: 9px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.form-info {
+    background: #eff6ff;
+    border: 1px solid #93c5fd;
+    color: #1e3a8a;
+    padding: 8px 11px;
+    border-radius: 6px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.form-content{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 4px;
+}
+
+.form-content label{
+    font-family: 'Secular One', sans-serif;
+    font-size: 15px;
+    padding-top: 8px;
+    color: #1f2937;
+}
+
+.form-content input,
+.form-content select,
+.form-content textarea{
+    font-family: inherit;
+    font-size: 14px;
+    padding: 9px 11px;
+    border-radius: 6px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #111827;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.form-content input:focus,
+.form-content select:focus,
+.form-content textarea:focus{
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.form-content input[readonly] {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.form-row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.extra-line{
+    text-align: center;
+    color: #1d4ed8;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.extra-line:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.buttons{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.close{
+    background: crimson;
+}
+
+.close:hover{
+    background: tomato;
+}
+
+.confirm{
+    display: flex;
+    flex-direction: column;
+    font-size: 26px;
+    font-family: 'Secular One', sans-serif;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    text-align: center;
+    padding: 20px;
+    gap: 16px;
+}
+
+.corner{
+    position: absolute;
+    z-index: 5;
+    width: auto;
+    padding: 10px 20px;
+    bottom: 28px;
+    left: 20px;
+    margin-top: 0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
